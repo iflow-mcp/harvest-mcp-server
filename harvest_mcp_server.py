@@ -302,6 +302,9 @@ async def get_unsubmitted_timesheets(
     return json.dumps(filtered_response, indent=2)
 
 
-if __name__ == "__main__":
+def main():
     # Initialize and run the server
     mcp.run(transport="stdio")
+
+if __name__ == "__main__":
+    main()

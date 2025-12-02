@@ -1,5 +1,5 @@
 [project]
-name = "harvest-mcp"
+name = "iflow-mcp_harvest-mcp"
 version = "0.1.0"
 description = "A simple MCP server for Harvest"
 readme = "README.md"
@@ -8,3 +8,6 @@ dependencies = [
     "httpx>=0.28.1",
     "mcp>=1.4.1",
 ]
+
+[project.scripts]
+harvest-mcp-server = "harvest_mcp_server:main"
